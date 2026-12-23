@@ -715,3 +715,6 @@ table.plain td small { display: block; font-size: .8rem; color: var(--muted); fo
 .evfig__ver--oud { background: var(--warn-bg); color: var(--warn); }
 .evfig__note { margin: .4rem 0 0; font-size: .9rem; line-height: 1.5; color: var(--ink-soft); }
 .opdr-head { margin-top: .9rem; padding: .7rem 1.25rem; border-top: 3px solid var(--petrol-ink); background: var(--line); font-family: var(--f-mono); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--petrol-ink); font-weight: 600; }
+/* Bewijs direct onder de invulbalk */
+.lu__bewijs { border-top: 1px solid var(--line); padding: 1rem 1.25rem 1.15rem; display: grid; gap: .75rem; }
+.lu__bewijs-k { font-family: var(--f-display); font-size: 1.08rem; font-weight: 600; }
